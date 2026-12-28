@@ -1,0 +1,21 @@
+.tab {
+  display: flex;
+  gap: 8px;
+}
+
+.tab button {
+  min-height: 46px;
+  padding: 0 20px;
+  background: transparent;
+  border: 1.5px solid var(--hitam);
+  border-radius: 99px;
+  color: var(--hitam);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.tab button[aria-pressed="true"] {
+  background: var(--hitam);
+  color: #fff;
+}

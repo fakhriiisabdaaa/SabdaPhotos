@@ -1,0 +1,66 @@
+.header {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 18px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  color: var(--merah);
+  font-family: var(--font-judul);
+  font-weight: 800;
+  font-size: 28px;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  font-weight: 500;
+}
+
+.menu a {
+  text-decoration: none;
+}
+
+.menu a:not(.tombol) {
+  padding: 10px 0;
+}
+
+.header-langkah {
+  color: var(--abu);
+  font-size: 16px;
+}
+
+@media (max-width: 720px) {
+  .header {
+    padding: 10px 20px;
+  }
+}
+/* Ikon di samping nama website */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-ikon {
+  width: 40px;
+  height: 40px;
+}
+
+@media (max-width: 720px) {
+  .logo {
+    gap: 8px;
+    font-size: 24px;
+  }
+
+  .logo-ikon {
+    width: 34px;
+    height: 34px;
+  }
+}

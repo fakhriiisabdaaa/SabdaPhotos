@@ -1,0 +1,49 @@
+.masalah {
+  min-height: 100%;
+  padding: 40px;
+  display: grid;
+  place-items: center;
+  background: #26222e;
+}
+
+.masalah-isi {
+  max-width: 480px;
+}
+
+.masalah h1 {
+  font-size: 40px;
+}
+
+.masalah p {
+  margin: 16px 0;
+  color: #e4e0e9;
+}
+
+.masalah ol {
+  margin: 0 0 24px;
+  padding-left: 24px;
+}
+
+.masalah li {
+  margin-bottom: 8px;
+}
+
+.masalah-tombol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+@media (max-width: 720px) {
+  .masalah {
+    padding: 26px 20px;
+  }
+
+  .masalah h1 {
+    font-size: 30px;
+  }
+
+  .masalah-tombol {
+    flex-direction: column;
+  }
+}

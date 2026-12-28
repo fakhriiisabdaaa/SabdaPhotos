@@ -1,0 +1,126 @@
+.hasil {
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding: 40px 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 110px;
+}
+
+.hasil-strip {
+  flex: none;
+  max-width: 260px;
+}
+
+.hasil-strip.hasil-kolom-2 {
+  max-width: 440px;
+}
+
+.hasil-strip img {
+  max-width: 100%;
+  max-height: calc(100vh - 110px);
+  display: block;
+  transform: rotate(-3deg);
+  /* Garis dan bayangan, supaya bingkai putih tetap terlihat di latar pink.
+     Hanya di layar, tidak ikut terunduh. */
+  outline: 1.5px solid rgba(21, 19, 26, 0.22);
+  box-shadow: 0 24px 48px rgba(84, 20, 36, 0.28);
+}
+
+.hasil-panel {
+  max-width: 440px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.hasil-panel h1 {
+  font-size: 64px;
+}
+
+.hasil-panel p {
+  margin: 8px 0 10px;
+  color: var(--abu);
+  font-size: 19px;
+}
+
+.hasil-panel button {
+  background: transparent;
+  color: var(--hitam);
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.hasil-panel button:hover {
+  background: #fff;
+}
+
+.hasil-ubah {
+  align-self: center;
+  padding: 10px;
+  font-weight: 700;
+}
+
+@media (max-width: 860px) {
+  .hasil {
+    padding: 28px 20px 20px;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 28px;
+  }
+
+  .hasil-strip {
+    max-width: 150px;
+  }
+
+  .hasil-strip.hasil-kolom-2 {
+    max-width: 290px;
+  }
+
+  .hasil-panel {
+    width: 100%;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .hasil-panel h1 {
+    font-size: 32px;
+  }
+
+  .hasil-panel p {
+    margin: 0 0 4px;
+    font-size: 16px;
+  }
+}
+/* Tema hitam. Hapus blok ini kalau ingin kembali ke latar pink. */
+.hasil {
+  background: var(--hitam);
+  color: #fff;
+}
+
+.hasil-strip img {
+  outline: 2px solid rgba(255, 255, 255, 0.55);
+  box-shadow: none;
+}
+
+.hasil-panel p {
+  color: #cfcad6;
+}
+
+.hasil-panel button {
+  border-color: #fff;
+  color: #fff;
+}
+
+.hasil-panel button:hover {
+  background: #37333f;
+}
+
+.hasil-ubah {
+  color: #fff;
+}
+
+.hasil-panel :is(a, button):focus-visible {
+  outline-color: var(--kuning);
+}

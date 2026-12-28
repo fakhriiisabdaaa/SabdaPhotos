@@ -1,0 +1,200 @@
+/* Bagian paling atas */
+.pembuka {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 36px 24px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 48px;
+}
+
+.pembuka-teks {
+  flex: 1;
+  max-width: 540px;
+  padding-bottom: 72px;
+}
+
+.pembuka h1 {
+  font-size: clamp(46px, 6vw, 74px);
+}
+
+.pembuka .merah {
+  color: var(--merah);
+}
+
+.pembuka-isi {
+  max-width: 440px;
+  margin: 26px 0 30px;
+  color: var(--abu);
+  font-size: 20px;
+}
+
+.pembuka-tombol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.pembuka-catatan {
+  margin: 26px 0 0;
+  color: var(--abu);
+  font-size: 15px;
+}
+
+.pembuka-strip {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: flex-start;
+  gap: 60px;
+  margin: 0 20px -46px 0;
+}
+
+.pembuka-strip .strip:first-child {
+  transform: rotate(-5deg);
+}
+
+.pembuka-strip .strip:last-child {
+  transform: translateY(26px) rotate(6deg);
+}
+
+/* Cara pakai */
+.cara {
+  background: #fff;
+}
+
+.cara-isi {
+  max-width: 1072px;
+  margin: 0 auto;
+  padding: 84px 24px 56px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 56px;
+}
+
+.cara-nomor {
+  display: block;
+  margin-bottom: 12px;
+  color: var(--merah);
+  font-family: var(--font-judul);
+  font-weight: 800;
+  font-size: 44px;
+  line-height: 1;
+}
+
+.cara h2 {
+  margin-bottom: 4px;
+  font-family: var(--font-isi);
+  font-weight: 700;
+  font-size: 21px;
+  line-height: 1.4;
+  letter-spacing: 0;
+}
+
+.cara p {
+  margin: 0;
+  color: var(--abu);
+}
+
+/* Bingkai populer */
+.populer {
+  max-width: 1072px;
+  margin: 0 auto;
+  padding: 64px 24px;
+}
+
+.populer-kepala {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 24px;
+  margin-bottom: 24px;
+}
+
+.populer-kepala h2 {
+  font-size: 36px;
+}
+
+.populer-kepala a {
+  padding: 10px 0;
+  font-weight: 700;
+}
+
+.populer-daftar {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+/* Laptop kecil dan tablet */
+@media (max-width: 1000px) {
+  .pembuka {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .pembuka-teks {
+    padding-bottom: 0;
+  }
+
+  .pembuka-strip {
+    margin-right: 0;
+    justify-content: center;
+  }
+}
+
+/* HP */
+@media (max-width: 720px) {
+  .pembuka {
+    padding: 14px 20px 0;
+    gap: 34px;
+  }
+
+  .pembuka-isi {
+    margin: 14px 0 20px;
+    font-size: 18px;
+  }
+
+  .pembuka-tombol {
+    flex-direction: column;
+  }
+
+  .pembuka-catatan {
+    margin-top: 16px;
+  }
+
+  .pembuka-strip {
+    gap: 32px;
+    margin-bottom: -30px;
+  }
+
+  .cara-isi {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 78px 20px 40px;
+  }
+
+  .cara-langkah {
+    display: grid;
+    grid-template-columns: 40px 1fr;
+  }
+
+  .cara-nomor {
+    font-size: 36px;
+  }
+
+  .populer {
+    padding: 40px 20px;
+  }
+
+  .populer-kepala h2 {
+    font-size: 30px;
+  }
+
+  .populer-daftar {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px 14px;
+  }
+}

@@ -1,0 +1,55 @@
+.galeri {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 32px 24px 64px;
+}
+
+.galeri-kepala {
+  margin-bottom: 28px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.galeri h1 {
+  font-size: 52px;
+}
+
+.galeri p {
+  margin: 8px 0 0;
+  color: var(--abu);
+}
+
+.galeri-daftar {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px 24px;
+}
+
+.galeri-daftar a {
+  text-decoration: none;
+  transition: transform 0.15s;
+}
+
+.galeri-daftar a:hover {
+  transform: translateY(-4px);
+}
+
+@media (max-width: 900px) {
+  .galeri-daftar {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px 14px;
+  }
+}
+
+@media (max-width: 720px) {
+  .galeri {
+    padding: 12px 16px 40px;
+  }
+
+  .galeri h1 {
+    font-size: 34px;
+  }
+}

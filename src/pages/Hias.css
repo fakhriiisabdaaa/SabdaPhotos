@@ -1,0 +1,262 @@
+.hias-isi {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 8px 24px 48px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 88px;
+}
+
+/* Pratinjau strip, ikut terlihat saat pilihan digulir */
+.hias-strip {
+  position: sticky;
+  top: 20px;
+  flex: none;
+  max-width: 256px;
+}
+
+.hias-strip.hias-kolom-2 {
+  max-width: 380px;
+}
+
+.hias-strip img {
+  max-width: 100%;
+  max-height: calc(100vh - 120px);
+  display: block;
+  box-shadow: 0 18px 38px rgba(84, 20, 36, 0.2);
+}
+
+.hias-panel {
+  flex: 1;
+  min-width: 0;
+  max-width: 560px;
+}
+
+.hias-panel h1 {
+  margin-bottom: 26px;
+  font-size: 46px;
+}
+
+.hias-panel h2 {
+  margin-bottom: 10px;
+  font-family: var(--font-isi);
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0;
+}
+
+.hias-bagian {
+  margin-bottom: 26px;
+}
+
+.hias-tab {
+  display: none;
+}
+
+/* Pilihan bingkai */
+.hias-bingkai {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 10px;
+}
+
+.hias-bingkai.hias-polos {
+  margin-bottom: 24px;
+}
+
+.hias-bingkai button {
+  padding: 6px 0 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  background: transparent;
+  border: 0;
+  color: var(--hitam);
+  font: inherit;
+  font-size: 15px;
+  line-height: 1.2;
+  cursor: pointer;
+}
+
+.contoh {
+  width: 52px;
+  height: 52px;
+  border: 1.5px solid var(--hitam);
+  border-radius: 50%;
+}
+
+.hias-tema .contoh {
+  width: 72px;
+  border-radius: 12px;
+}
+
+.hias-bingkai button[aria-pressed="true"] {
+  font-weight: 700;
+}
+
+.hias-bingkai button[aria-pressed="true"] .contoh {
+  outline: 3px solid var(--merah);
+  outline-offset: 3px;
+}
+
+/* Pilihan filter */
+.hias-filter {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.hias-filter button {
+  padding: 5px 5px 9px;
+  background: transparent;
+  border: 1.5px solid var(--hitam);
+  border-radius: 14px;
+  color: var(--hitam);
+  font: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.2;
+  cursor: pointer;
+}
+
+.hias-filter button[aria-pressed="true"] {
+  background: var(--hitam);
+  color: #fff;
+}
+
+.hias-filter img {
+  width: 100%;
+  margin-bottom: 7px;
+  display: block;
+  border-radius: 9px;
+}
+
+/* Teks dan tanggal */
+.hias-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.hias-form label {
+  min-width: 0;
+  font-weight: 700;
+}
+
+.hias-form input {
+  width: 100%;
+  min-height: 50px;
+  margin-top: 6px;
+  padding: 0 16px;
+  display: block;
+  background: #fff;
+  border: 1.5px solid var(--hitam);
+  border-radius: 12px;
+  color: var(--hitam);
+  font: inherit;
+  font-weight: 400;
+}
+
+.hias-centang {
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.hias-centang input {
+  width: 22px;
+  height: 22px;
+  margin: 0;
+  accent-color: var(--merah);
+}
+
+.hias-tombol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* HP: strip di atas, pilihan dibagi menjadi tab */
+@media (max-width: 720px) {
+  .hias-isi {
+    padding: 0;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .hias-strip {
+    position: static;
+    max-width: 140px;
+  }
+
+  .hias-strip.hias-kolom-2 {
+    max-width: 300px;
+  }
+
+  .hias-panel {
+    width: 100%;
+    max-width: none;
+    padding: 18px 16px 24px;
+    background: #fff;
+    border-radius: 24px 24px 0 0;
+  }
+
+  .hias-panel h1 {
+    margin-bottom: 14px;
+    font-size: 26px;
+    text-align: center;
+  }
+
+  .hias-tab {
+    margin-bottom: 16px;
+    display: block;
+  }
+
+  .hias-tab button {
+    flex: 1;
+    padding: 0;
+  }
+
+  .hias-bagian {
+    display: none;
+  }
+
+  .hias-bagian.hias-aktif {
+    display: block;
+  }
+
+  .hias-bingkai button {
+    font-size: 13px;
+  }
+
+  .hias-bingkai.hias-tema {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .contoh {
+    width: 44px;
+    height: 44px;
+  }
+
+  .hias-tema .contoh {
+    width: 62px;
+  }
+
+  .hias-filter button {
+    font-size: 14px;
+  }
+
+  .hias-form {
+    grid-template-columns: 1fr;
+  }
+
+  .hias-tombol {
+    flex-direction: column;
+  }
+}

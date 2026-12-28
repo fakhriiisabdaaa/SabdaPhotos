@@ -1,0 +1,204 @@
+.tata-isi {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 36px 24px 48px;
+}
+
+.tata h1 {
+  margin-bottom: 36px;
+  font-size: 48px;
+  text-align: center;
+}
+
+/* Kartu pilihan tata letak */
+.tata-daftar {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.tata-kartu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 26px 16px 22px;
+  background: #fff;
+  border: 3px solid transparent;
+  border-radius: 18px;
+  color: var(--hitam);
+  font: inherit;
+  cursor: pointer;
+}
+
+.tata-kartu:hover {
+  border-color: #f7c8d0;
+}
+
+/* Kartu yang sedang dipilih */
+.tata-kartu[aria-pressed="true"] {
+  border-color: var(--merah);
+}
+
+.tata-contoh {
+  height: 240px;
+  margin-bottom: 20px;
+  display: grid;
+  place-items: center;
+}
+
+.tata-nama {
+  font-weight: 700;
+  font-size: 19px;
+}
+
+.tata-jumlah {
+  color: var(--abu);
+  font-size: 15px;
+}
+
+/* Gambar kecil strip di dalam kartu */
+.mini {
+  display: grid;
+  gap: 4px;
+  padding: 5px 5px 19px;
+  background: var(--hitam);
+}
+
+.mini-kolom-1 {
+  width: 60px;
+}
+
+.mini-kolom-2 {
+  width: 124px;
+  grid-template-columns: 1fr 1fr;
+}
+
+.mini-foto {
+  aspect-ratio: 4 / 3;
+  background: #f7c8d0;
+}
+
+/* Hitung mundur dan tombol kamera */
+.tata-bawah {
+  margin-top: 36px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.waktu {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.waktu-judul {
+  margin-right: 6px;
+  font-weight: 700;
+}
+
+.waktu-tombol {
+  min-height: 46px;
+  padding: 0 20px;
+  background: transparent;
+  border: 1.5px solid var(--hitam);
+  border-radius: 99px;
+  color: var(--hitam);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.waktu-tombol[aria-pressed="true"] {
+  background: var(--hitam);
+  color: #fff;
+}
+
+/* HP */
+@media (max-width: 720px) {
+  .tata-isi {
+    padding: 10px 16px 24px;
+  }
+
+  .tata h1 {
+    margin-bottom: 18px;
+    font-size: 32px;
+    text-align: left;
+  }
+
+  .tata-daftar {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .tata-kartu {
+    padding: 14px 8px 12px;
+  }
+
+  .tata-contoh {
+    height: 146px;
+    margin-bottom: 8px;
+  }
+
+  .mini {
+    gap: 3px;
+    padding: 3px 3px 12px;
+  }
+
+  .mini-kolom-1 {
+    width: 37px;
+  }
+
+  .mini-kolom-2 {
+    width: 76px;
+  }
+
+  .tata-nama {
+    font-size: 17px;
+  }
+
+  .tata-bawah {
+    margin-top: 18px;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .waktu {
+    flex-wrap: wrap;
+  }
+
+  .waktu-judul {
+    width: 100%;
+  }
+
+  .waktu-tombol {
+    flex: 1;
+  }
+}
+/* Tombol kembali: di kiri judul pada laptop, di atas judul pada layar kecil */
+.tata-isi {
+  position: relative;
+}
+
+.tata-kembali {
+  position: absolute;
+  top: 38px;
+  left: 24px;
+  padding: 10px 0;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.tata-kembali:hover {
+  color: var(--merah);
+}
+
+@media (max-width: 1080px) {
+  .tata-kembali {
+    position: static;
+    display: inline-block;
+    margin-bottom: 8px;
+  }
+}

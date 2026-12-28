@@ -1,0 +1,52 @@
+.strip {
+  width: 200px;
+  flex: none;
+  padding: 11px 11px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  box-shadow: 0 22px 44px rgba(84, 20, 36, 0.22);
+}
+
+.strip img {
+  width: 100%;
+  display: block;
+}
+
+.strip-merah {
+  background: var(--merah);
+  color: #fff;
+}
+
+.strip-putih {
+  background: #fff;
+  color: var(--hitam);
+}
+
+.hitam-putih {
+  filter: grayscale(1);
+}
+
+.strip-teks {
+  margin: 0;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  font-family: var(--font-judul);
+  font-weight: 700;
+  font-size: 16px;
+  white-space: nowrap;
+}
+
+@media (max-width: 720px) {
+  .strip {
+    width: 146px;
+    padding: 8px 8px 0;
+    gap: 4px;
+  }
+
+  .strip-teks {
+    height: 38px;
+    font-size: 12.5px;
+  }
+}

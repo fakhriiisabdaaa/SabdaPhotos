@@ -1,0 +1,105 @@
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=DM+Sans:wght@400;500;700&display=swap");
+
+/* Warna dan font untuk seluruh website. Ubah di sini, semua halaman ikut berubah. */
+:root {
+  --merah: #c8102e;
+  --hitam: #15131a;
+  --pink: #ffeff3;
+  --kuning: #ffd84d;
+  --abu: #54424a;
+  --font-judul: "Bricolage Grotesque", Arial, sans-serif;
+  --font-isi: "DM Sans", Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--pink);
+  color: var(--hitam);
+  font-family: var(--font-isi);
+  font-size: 17px;
+  line-height: 1.55;
+  overflow-x: hidden;
+}
+
+h1,
+h2 {
+  margin: 0;
+  font-family: var(--font-judul);
+  font-weight: 800;
+  line-height: 1.03;
+  letter-spacing: -0.03em;
+}
+
+a {
+  color: var(--hitam);
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #2e5d8b;
+  outline-offset: 3px;
+}
+
+/* Tombol, dipakai di semua halaman */
+.tombol {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 24px;
+  border: 2px solid transparent;
+  border-radius: 99px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.tombol-besar {
+  min-height: 58px;
+  padding: 0 32px;
+  font-size: 18px;
+}
+
+.tombol-merah {
+  background: var(--merah);
+  color: #fff;
+}
+
+.tombol-merah:hover {
+  background: #a30b24;
+}
+
+.tombol-hitam {
+  background: var(--hitam);
+  color: #fff;
+}
+
+.tombol-hitam:hover {
+  background: #37333f;
+}
+
+.tombol-garis {
+  border-color: var(--hitam);
+}
+
+.tombol-garis:hover {
+  background: #fff;
+}
+
+/* Penanda untuk isi yang hanya tampil di laptop atau hanya di HP */
+.hanya-hp {
+  display: none;
+}
+
+@media (max-width: 720px) {
+  .hanya-laptop {
+    display: none !important;
+  }
+
+  .hanya-hp {
+    display: inline;
+  }
+}

@@ -1,0 +1,19 @@
+.bingkai {
+  padding: 14px;
+}
+
+.bingkai img {
+  width: 100%;
+  display: block;
+}
+
+.bingkai-nama {
+  margin: 10px 0 0;
+  font-size: 17px;
+}
+
+@media (max-width: 720px) {
+  .bingkai {
+    padding: 9px;
+  }
+}
