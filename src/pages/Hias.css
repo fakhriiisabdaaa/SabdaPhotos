@@ -160,6 +160,22 @@
   font-weight: 400;
 }
 
+/* Safari di iPhone: kolom tanggal melebar keluar kalau tampilan bawaannya dipakai */
+.hias-form input[type="date"] {
+  -webkit-appearance: none;
+  appearance: none;
+  min-width: 0;
+  max-width: 100%;
+  height: 50px;
+  display: flex;
+  align-items: center;
+}
+
+.hias-form input[type="date"]::-webkit-date-and-time-value {
+  margin: 0;
+  text-align: left;
+}
+
 .hias-centang {
   min-height: 48px;
   display: flex;
